@@ -1,293 +1,235 @@
 <?php include 'includes/header.php'; ?>
+<!-- Aquí termina la barra inferior de derechos del footer anterior -->
+    </div>
+</footer>
 
-<section id="inicio" class="min-h-[85vh] flex items-center bg-gradient-to-b from-white to-nuvilaCrema py-16">
+<!-- Llamamos al nuevo componente de widgets para que se renderice aquí -->
+<?php include 'includes/widgets.php'; ?>
+
+</body>
+</html>
+
+<!-- ==========================================
+     1. HERO - PRESENTACIÓN DE MARCA
+     ========================================== -->
+<section class="min-h-[85vh] flex items-center bg-gradient-to-b from-white to-nuvilaCrema py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
         <div class="space-y-6">
-            <span class="text-nuvilaVerde font-semibold uppercase tracking-widest text-sm block">Suavizante Ecológico</span>
-            <h1 class="font-serif text-5xl md:text-6xl text-nuvilaVerdeOscuro leading-tight">
-                Más suavidad,<br><span class="italic">menos impacto.</span>
+            <span class="text-nuvilaVerde font-bold uppercase tracking-widest text-base block animate-pulse">Suavizante Ecológico Local</span>
+            <h1 class="font-serif text-5xl md:text-6xl text-nuvilaVerdeOscuro leading-tight font-semibold">
+                Da el primer paso hacia un<br><span class="italic">lavado sustentable, seguro y consciente.</span>
             </h1>
-            <p class="text-gray-600 text-lg leading-relaxed max-w-md">
-                Suavidad que cuida tu ropa y respeta nuestro planeta. Elaborado con ingredientes biodegradables y aromas naturales duraderos de lavanda y eucalipto.
+            <p class="text-gray-800 text-xl leading-relaxed max-w-md font-medium">
+                Tecnología verde que transforma tu ropa, sustentabilidad que protege nuestro planeta.
             </p>
             <div class="pt-4 flex gap-4">
-                <a href="#beneficios" class="bg-nuvilaVerde hover:bg-nuvilaVerdeOscuro text-white px-8 py-3.5 rounded-full font-semibold transition inline-block shadow-md">
-                    Conocer características
+                <a href="catalogo.php" class="bg-nuvilaVerde hover:bg-nuvilaVerdeOscuro text-white px-8 py-4 rounded-full font-bold transition-all duration-300 inline-block shadow-md hover:shadow-lg hover:-translate-y-0.5 text-base">
+                    Ver Catálogo Comercial
                 </a>
-                <a href="#porter" class="border border-nuvilaVerde text-nuvilaVerdeOscuro hover:bg-nuvilaHueso px-6 py-3.5 rounded-full font-semibold transition inline-block">
-                    Análisis de Mercado
+                <a href="#soluciones-infra" class="border-2 border-nuvilaVerde text-nuvilaVerdeOscuro hover:bg-nuvilaHueso px-6 py-4 rounded-full font-bold transition-all duration-300 inline-block text-base">
+                    Conocer Soluciones
                 </a>
             </div>
         </div>
         <div class="flex justify-center">
-            <div class="bg-white p-4 rounded-3xl shadow-xl border border-nuvilaHueso max-w-sm w-full">
+            <div class="bg-white p-5 rounded-3xl shadow-xl border border-nuvilaHueso max-w-sm w-full transition-transform duration-500 hover:scale-105">
                 <div class="overflow-hidden rounded-2xl bg-nuvilaHueso/20">
-                    <img src="assets/css/img/nuvila.jpeg" alt="Nuvila Refill 1.5L" class="w-full h-auto object-cover hover:scale-105 transition duration-500">
+                    <img src="assets/css/img/hero.jpeg" alt="Nuvila Refill 1.5L" class="w-full h-auto object-cover">
                 </div>
                 <div class="pt-4 pb-2 text-center">
-                    <div class="flex justify-center items-center gap-1.5 text-nuvilaVerde font-serif font-semibold text-lg">
-                        <i class="fa-solid fa-leaf text-sm"></i> Nuvila Refill
+                    <div class="flex justify-center items-center gap-1.5 text-nuvilaVerde font-serif font-bold text-xl">
+                        <i class="fa-solid fa-leaf"></i> Nuvila Refill
                     </div>
-                    <p class="text-xs text-gray-500 mt-1 tracking-wide uppercase">Empaque Eco-Sustentable 1.5L</p>
+                    <p class="text-sm text-gray-700 mt-1.5 tracking-wide uppercase font-bold">Empaque Eco-Sustentable 1.5L</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<section id="nosotros" class="py-20 bg-white">
-    <div class="max-w-5xl mx-auto px-4 text-center space-y-6">
-        <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro">¿Quiénes Somos?</h2>
-        <div class="w-16 h-0.5 bg-nuvilaVerde mx-auto"></div>
-        <p class="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto italic font-light">
-            "Nuvila es un suavizante ecológico diseñado con ingredientes biodegradables y amigables con el medio ambiente. Su propuesta se basa en ofrecer suavidad, aroma natural y reducción del impacto ambiental."
-        </p>
-    </div>
-</section>
-
-<section id="beneficios" class="py-20 bg-nuvilaCrema/50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro">Beneficios con Propósito</h2>
-            <p class="text-gray-500 mt-2">Cuidado real para tus prendas y el entorno</p>
+<!-- ==========================================
+     2. EJECUCIÓN CON IMAGEN DE PLANTA FÍSICA
+     ========================================== -->
+<section class="py-20 bg-white border-t border-b border-nuvilaHueso">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+        <!-- Imagen de la Fachada/Punto de Venta Real -->
+        <div class="rounded-3xl overflow-hidden shadow-lg border border-nuvilaHueso">
+            <img src="assets/css/img/puntoventa.jpeg" alt="Planta Piloto Nuvila" class="w-full h-80 object-cover hover:scale-105 transition duration-500">
         </div>
         
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div class="bg-white p-8 rounded-2xl border border-nuvilaHueso hover:shadow-lg transition group">
-                <div class="text-3xl mb-4 text-nuvilaVerde group-hover:scale-110 transition-transform inline-block">
-                    <i class="fa-solid fa-seedling"></i>
-                </div>
-                <h3 class="font-serif text-xl text-nuvilaVerdeOscuro mb-2">Natural</h3>
-                <p class="text-gray-600 text-sm">Ingredientes 100% biodegradables y aromas naturales a lavanda y eucalipto.</p>
-            </div>
-            
-            <div class="bg-white p-8 rounded-2xl border border-nuvilaHueso hover:shadow-lg transition group">
-                <div class="text-3xl mb-4 text-nuvilaVerde group-hover:scale-110 transition-transform inline-block">
-                    <i class="fa-regular fa-heart"></i>
-                </div>
-                <h3 class="font-serif text-xl text-nuvilaVerdeOscuro mb-2">Cuidado</h3>
-                <p class="text-gray-600 text-sm">Suavidad profunda que se siente al tacto y protege las pieles más delicadas.</p>
-            </div>
-            
-            <div class="bg-white p-8 rounded-2xl border border-nuvilaHueso hover:shadow-lg transition group">
-                <div class="text-3xl mb-4 text-nuvilaVerde group-hover:scale-110 transition-transform inline-block">
-                    <i class="fa-solid fa-earth-americas"></i>
-                </div>
-                <h3 class="font-serif text-xl text-nuvilaVerdeOscuro mb-2">Sostenibilidad</h3>
-                <p class="text-gray-600 text-sm">Envase premium tipo Refill 100% reciclable para reducir radicalmente el uso de plástico.</p>
-            </div>
-            
-            <div class="bg-white p-8 rounded-2xl border border-nuvilaHueso hover:shadow-lg transition group">
-                <div class="text-3xl mb-4 text-nuvilaVerde group-hover:scale-110 transition-transform inline-block">
-                    <i class="fa-solid fa-droplet"></i>
-                </div>
-                <h3 class="font-serif text-xl text-nuvilaVerdeOscuro mb-2">Pureza</h3>
-                <p class="text-gray-600 text-sm">Fórmula libre de químicos pesados contaminantes, completamente segura para toda la familia.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="valores" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid md:grid-cols-2 gap-12 items-start mb-16">
-            <div class="bg-nuvilaCrema p-10 rounded-3xl space-y-4">
-                <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro">Nuestra Misión</h3>
-                <p class="text-gray-600 leading-relaxed text-sm">
-                    Desarrollar y ofrecer un suavizante ecológico de alta calidad que cuide las prendas de nuestros clientes mientras reduce el impacto ambiental, promoviendo hábitos de consumo responsables y contribuyendo a un futuro más sostenible.
-                </p>
-            </div>
-            <div class="bg-nuvilaCrema p-10 rounded-3xl space-y-4">
-                <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro">Nuestra Visión</h3>
-                <p class="text-gray-600 leading-relaxed text-sm">
-                    Consolidarnos como una marca local reconocida por ofrecer un suavizante ecológico de calidad, logrando la preferencia de consumidores comprometidos con el cuidado del medio ambiente y ampliando nuestra presencia en tiendas, mercados y canales digitales de la región.
-                </p>
-            </div>
-        </div>
-
-        <div class="text-center mb-10">
-            <h4 class="font-serif text-2xl text-nuvilaVerdeOscuro">Nuestros Valores</h4>
-        </div>
-        <div class="grid md:grid-cols-3 gap-8">
-            <div class="text-center p-6 space-y-2">
-                <h5 class="font-semibold text-nuvilaVerde text-lg">Respeto</h5>
-                <p class="text-gray-600 text-xs">Valoramos a nuestros clientes, colaboradores y al medio ambiente, actuando de manera responsable.</p>
-            </div>
-            <div class="text-center p-6 space-y-2">
-                <h5 class="font-semibold text-nuvilaVerde text-lg">Sustentabilidad</h5>
-                <p class="text-gray-600 text-xs">Promovemos el uso de prácticas y materiales que contribuyan al cuidado de los recursos naturales.</p>
-            </div>
-            <div class="text-center p-6 space-y-2">
-                <h5 class="font-semibold text-nuvilaVerde text-lg">Honestidad</h5>
-                <p class="text-gray-600 text-xs">Nos comprometemos a actuar con transparencia, ofreciendo información clara y productos reales.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="py-20 bg-nuvilaCrema/40 border-t border-nuvilaHueso">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <span class="text-nuvilaVerde font-semibold uppercase tracking-widest text-xs block">Análisis de Entorno</span>
-            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro mt-2">Diseñado para el Consumidor Consciente</h2>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-8">
-            <div class="bg-white p-8 rounded-3xl shadow-sm border border-nuvilaHueso space-y-4">
-                <div class="w-12 h-12 bg-nuvilaCrema rounded-full flex items-center justify-center text-xl text-nuvilaVerde">
-                    <i class="fa-solid fa-users"></i>
-                </div>
-                <h3 class="font-serif text-xl text-nuvilaVerdeOscuro">Público Objetivo</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">
-                    Dirigido a jóvenes y adultos de 18 a 35 años, y familias con niños que buscan un <strong>estilo de vida eco-friendly</strong>, priorizando la salud y la sustentabilidad en el hogar.
-                </p>
-            </div>
-
-            <div class="bg-white p-8 rounded-3xl shadow-sm border border-nuvilaHueso space-y-4">
-                <div class="w-12 h-12 bg-nuvilaCrema rounded-full flex items-center justify-center text-xl text-nuvilaVerde">
-                    <i class="fa-solid fa-shield-halved"></i>
-                </div>
-                <h3 class="font-serif text-xl text-nuvilaVerdeOscuro">Factor Dermatológico</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">
-                    Ideal para personas con afecciones en la piel o alergias provocadas por químicos agresivos. Nuestra fórmula delicada reduce drásticamente riesgos médicos e irritaciones.
-                </p>
-            </div>
-
-            <div class="bg-white p-8 rounded-3xl shadow-sm border border-nuvilaHueso space-y-4">
-                <div class="w-12 h-12 bg-nuvilaCrema rounded-full flex items-center justify-center text-xl text-nuvilaVerde">
-                    <i class="fa-solid fa-hand-holding-droplet"></i>
-                </div>
-                <h3 class="font-serif text-xl text-nuvilaVerdeOscuro">Compromiso Ambiental</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">
-                    Atacamos directamente el desabasto y la contaminación del agua provocada por la industria tradicional de detergentes, reduciendo la huella de carbono con insumos locales biodegradables.
-                </p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
         <div class="space-y-6">
-            <span class="text-nuvilaVerde font-semibold uppercase tracking-widest text-xs block">Estrategia Comercial</span>
-            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro leading-tight">
-                El reto de romper con la industria tradicional
-            </h2>
-            <p class="text-gray-600 text-sm leading-relaxed">
-                Sabemos que competir contra los gigantes tradicionales es un desafío económico debido al costo de insumos ecológicos especializados. Sin embargo, nos diferenciamos radicalmente al ser una marca firmemente comprometida con el entorno y la salud.
+            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro font-bold">Ejecución</h2>
+            <div class="w-16 h-1 bg-nuvilaVerde"></div>
+            <p class="text-sm text-nuvilaVerde font-bold uppercase tracking-wider">Infraestructura y Áreas Técnicas de Trabajo</p>
+            <p class="text-base text-gray-800 leading-relaxed font-normal">
+                Nuestra organización realiza la manufactura, adaptaciones e instalaciones del sistema de abasto como si fueran artistas y además bajo estricta norma ambiental. Al concluir el proyecto, el cliente se convierte en un miembro activo de la comunidad <strong class="text-nuvilaVerdeOscuro font-bold">Nuvila Responsable</strong> y recibe un manual de uso y operation de los contenedores, así como la debida capacitación familiar para optimizar el rendimiento de la fórmula vegetal.
             </p>
-            <div class="border-l-4 border-nuvilaVerde pl-4 py-2 italic text-xs text-gray-500">
-                "Nuestra ventaja competitiva radica en la transparencia de ingredientes y el modelo refill de bajo impacto."
-            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     3. SOLUCIONES DE INFRAESTRUCTURA (LOGÍSTICA INTERNA Y PRODUCCIÓN)
+     ========================================== -->
+<section id="soluciones-infra" class="py-20 bg-nuvilaCrema/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="text-center space-y-3">
+            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro font-bold">Soluciones de Infraestructura</h2>
+            <p class="text-nuvilaVerde text-sm uppercase tracking-wider font-bold">Adaptaciones físicas para mayor seguridad y cero desperdicios</p>
         </div>
 
-        <div class="bg-nuvilaCrema p-8 rounded-3xl border border-nuvilaHueso space-y-6">
-            <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro">Canales e Intermediarios</h3>
-            <p class="text-gray-600 text-xs">Alineados a las tendencias del mercado digital y el comercio cercano, operamos mediante:</p>
-            
-            <div class="grid grid-cols-2 gap-4 text-center">
-                <a href="#" target="_blank" class="bg-white p-4 rounded-xl border border-nuvilaHueso text-xs font-semibold text-nuvilaVerdeOscuro shadow-sm flex items-center justify-center gap-2 hover:bg-gray-50 hover:border-black transition duration-300">
-                    <i class="fa-brands fa-tiktok text-black"></i> TikTok Shop
-                </a>
-                
-                <a href="#" target="_blank" class="bg-white p-4 rounded-xl border border-nuvilaHueso text-xs font-semibold text-nuvilaVerdeOscuro shadow-sm flex items-center justify-center gap-2 hover:bg-gray-50 hover:border-orange-400 transition duration-300">
-                    <i class="fa-brands fa-amazon text-orange-500"></i> Amazon
-                </a>
-                
-                <a href="#" target="_blank" class="bg-white p-4 rounded-xl border border-nuvilaHueso text-xs font-semibold text-nuvilaVerdeOscuro shadow-sm flex items-center justify-center gap-2 hover:bg-gray-50 hover:border-yellow-400 transition duration-300">
-                    <i class="fa-solid fa-cart-shopping text-yellow-500"></i> Mercado Libre
-                </a>
-                
-                <a href="#proceso" class="bg-white p-4 rounded-xl border border-nuvilaHueso text-xs font-semibold text-nuvilaVerdeOscuro shadow-sm flex items-center justify-center gap-2 hover:bg-gray-50 hover:border-nuvilaVerde transition duration-300">
-                    <i class="fa-solid fa-store text-nuvilaVerde"></i> Tiendas Locales
-                </a>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Tarjeta 1: Almacenamiento en Zonas -->
+            <div class="bg-white rounded-3xl border border-nuvilaHueso shadow-sm overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md hover:-translate-y-1">
+                <div class="h-44 overflow-hidden bg-gray-100">
+                    <img src="assets/css/img/logistica.jpeg" alt="Almacén QR Nuvila" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 space-y-4">
+                    <h3 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold">Distribución en 4 Zonas</h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">El espacio de almacenamiento se divide físicamente de forma milimétrica según los requerimientos químicos y logísticos de cada insumo natural:</p>
+                    <ul class="text-sm text-gray-800 space-y-2 list-disc list-inside font-medium">
+                        <li><strong class="text-nuvilaVerdeOscuro">Zona 1:</strong> Aceites esenciales controlados.</li>
+                        <li><strong class="text-nuvilaVerdeOscuro">Zona 2:</strong> Ingredientes base y ácidos.</li>
+                        <li><strong class="text-nuvilaVerdeOscuro">Zona 3:</strong> Envases y tapas herméticas.</li>
+                        <li><strong class="text-nuvilaVerdeOscuro">Zona 4:</strong> Stock de producto terminado.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Tarjeta 2: Manufactura Limpia -->
+            <div class="bg-white rounded-3xl border border-nuvilaHueso shadow-sm overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md hover:-translate-y-1">
+                <div class="h-44 overflow-hidden bg-gray-100">
+                    <img src="assets/css/img/produccion.jpeg" alt="Línea de producción Nuvila" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 space-y-4">
+                    <h3 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold">Manufactura en Frío</h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">Instalación y diseño de una línea operativa a temperatura ambiente que elimina mermas térmicas y disminuye drásticamente el consumo de energía eléctrica:</p>
+                    <ul class="text-sm text-gray-800 space-y-2 list-disc list-inside font-medium">
+                        <li>Mezclado semi-mecanizado en HDPE.</li>
+                        <li>Cero emisiones de carbono en planta.</li>
+                        <li>Limpieza profunda con biodegradables.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Tarjeta 3: Ensamblaje Manual Hermético -->
+            <div class="bg-white rounded-3xl border border-nuvilaHueso shadow-sm overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md hover:-translate-y-1">
+                <div class="h-44 overflow-hidden bg-gray-100">
+                    <img src="assets/css/img/externa.jpeg" alt="Distribución y Despacho Nuvila" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 space-y-4">
+                    <h3 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold">Embalaje y Envase Seguro</h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">Traslado exacto mediante dosificadores manuales de palanca hacia botellas premium reciclables, garantizando hermeticidad total:</p>
+                    <ul class="text-sm text-gray-800 space-y-2 list-disc list-inside font-medium">
+                        <li>Llenado exacto con jarras graduadas.</li>
+                        <li>Colocación manual hermética de tapas.</li>
+                        <li>Cajas de cartón reciclado en estantes.</li>
+                    </ul>
+                </div>
             </div>
         </div>
     </div>
 </section>
 
-<section id="proceso" class="py-20 bg-nuvilaCrema/20 border-t border-nuvilaHueso">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <span class="text-nuvilaVerde font-semibold uppercase tracking-widest text-xs block">Eficiencia Operativa</span>
-            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro mt-2">Nuestra Cadena de Valor Completa</h2>
-            <p class="text-gray-500 text-sm mt-2">Procesos optimizados bajo estrictas normas de control y sustentabilidad.</p>
+<!-- ==========================================
+     4. SOLUCIONES TECNOLÓGICAS (MARKETING Y POSTVENTA DIGITAL)
+     ========================================== -->
+<section id="soluciones-eco" class="py-20 bg-white border-t border-b border-nuvilaHueso">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="text-center space-y-3">
+            <h2 class="font-serif text-3xl md:text-4xl text-nuvilaVerdeOscuro font-bold">Soluciones Tecnológicas</h2>
+            <p class="text-nuvilaVerde text-sm uppercase tracking-wider font-bold">Innovación digital para autonomía, trazabilidad y control</p>
         </div>
 
-        <div class="bg-white p-8 rounded-3xl shadow-md border border-nuvilaHueso">
-            <style>
-                .tab-content { display: none; }
-                #tab1:checked ~ .tabs-container #content1,
-                #tab2:checked ~ .tabs-container #content2,
-                #tab3:checked ~ .tabs-container #content3,
-                #tab4:checked ~ .tabs-container #content4,
-                #tab5:checked ~ .tabs-container #content5,
-                #tab6:checked ~ .tabs-container #content6 { display: block; }
-
-                #tab1:checked ~ .nav-tabs #label1,
-                #tab2:checked ~ .nav-tabs #label2,
-                #tab3:checked ~ .nav-tabs #label3,
-                #tab4:checked ~ .nav-tabs #label4,
-                #tab5:checked ~ .nav-tabs #label5,
-                #tab6:checked ~ .nav-tabs #label6 {
-                    background-color: #5B7053;
-                    color: white;
-                    border-color: #5B7053;
-                }
-            </style>
-
-            <input type="radio" name="value-chain" id="tab1" class="hidden" checked>
-            <input type="radio" name="value-chain" id="tab2" class="hidden">
-            <input type="radio" name="value-chain" id="tab3" class="hidden">
-            <input type="radio" name="value-chain" id="tab4" class="hidden">
-            <input type="radio" name="value-chain" id="tab5" class="hidden">
-            <input type="radio" name="value-chain" id="tab6" class="hidden">
-
-            <div class="nav-tabs grid grid-cols-2 md:grid-cols-6 gap-2 mb-10 border-b border-nuvilaHueso pb-6">
-                <label id="label1" for="tab1" class="cursor-pointer text-center py-2 px-1 rounded-xl border border-nuvilaHueso bg-nuvilaCrema/50 font-serif text-xs font-semibold text-nuvilaVerdeOscuro transition-all">1. Logística Interna</label>
-                <label id="label2" for="tab2" class="cursor-pointer text-center py-2 px-1 rounded-xl border border-nuvilaHueso bg-nuvilaCrema/50 font-serif text-xs font-semibold text-nuvilaVerdeOscuro transition-all">2. Operaciones</label>
-                <label id="label3" for="tab3" class="cursor-pointer text-center py-2 px-1 rounded-xl border border-nuvilaHueso bg-nuvilaCrema/50 font-serif text-xs font-semibold text-nuvilaVerdeOscuro transition-all">3. Logística Externa</label>
-                <label id="label4" for="tab4" class="cursor-pointer text-center py-2 px-1 rounded-xl border border-nuvilaHueso bg-nuvilaCrema/50 font-serif text-xs font-semibold text-nuvilaVerdeOscuro transition-all">4. Marketing y Ventas</label>
-                <label id="label5" for="tab5" class="cursor-pointer text-center py-2 px-1 rounded-xl border border-nuvilaHueso bg-nuvilaCrema/50 font-serif text-xs font-semibold text-nuvilaVerdeOscuro transition-all">5. Postventa</label>
-                <label id="label6" for="tab6" class="cursor-pointer text-center py-2 px-1 rounded-xl border border-nuvilaHueso bg-nuvilaVerde/20 font-serif text-xs font-semibold text-nuvilaVerdeOscuro transition-all"><i class="fa-solid fa-gear mr-1"></i> Soporte Estructural</label>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Tecnología 1: App Móvil de Almacén -->
+            <div class="bg-nuvilaCrema/40 p-8 rounded-3xl border border-nuvilaHueso flex flex-col justify-between transition-all duration-300 hover:bg-nuvilaCrema/70 shadow-sm">
+                <div class="space-y-3">
+                    <div class="text-nuvilaVerde text-2xl"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold">Automatización de Inventarios</h3>
+                    <p class="text-sm text-gray-800 leading-relaxed font-normal">Implementación de una aplicación móvil corporativa para registrar las entradas y salidas del almacén, asegurando la rotación óptima de ingredientes vegetales.</p>
+                    <div class="pt-2">
+                        <span class="inline-block bg-white text-nuvilaVerde text-xs px-3 py-1 rounded-full font-bold border border-nuvilaHueso">Eliminación completa de mermas</span>
+                    </div>
+                </div>
             </div>
 
-            <div class="tabs-container min-h-[260px]">
-                <div id="content1" class="tab-content">
-                    <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro mb-2">Control de Insumos vía QR</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Recepción y almacenamiento continuo de materias primas con proveedores auditados. El inventario se automatiza mediante códigos QR en cuatro zonas críticas: aceites esenciales, vinagre/glicerina, envases y producto terminado.</p>
+            <!-- Tecnología 2: Canales de Venta Digitales -->
+            <div class="bg-nuvilaCrema/40 rounded-3xl border border-nuvilaHueso overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md shadow-sm">
+                <div class="h-40 overflow-hidden bg-gray-100">
+                    <img src="assets/css/img/marketingventas.jpeg" alt="Canales digitales de venta Nuvila" class="w-full h-full object-cover">
                 </div>
-                <div id="content2" class="tab-content">
-                    <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro mb-2">Manufactura en Frío</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Mezclado a temperatura ambiente que elimina mermas y reduce radicalmente el consumo energético. Proceso de llenado manual exacto con jarras graduadas, colocación hermética de tapas y etiquetado con base en normativas ambientales.</p>
+                <div class="p-6 space-y-3">
+                    <h3 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold">Estrategia Omnicanal</h3>
+                    <p class="text-sm text-gray-800 leading-relaxed font-normal">Integración de pasarelas informativas y catálogos en TikTok Shop, Amazon Logistics, Mercado Libre y Facebook para levantar pedidos de manera digital.</p>
+                    <span class="inline-block bg-white text-nuvilaVerde text-xs px-3 py-1 rounded-full font-bold border border-nuvilaHueso">Venta Virtual sin Renta Física</span>
                 </div>
-                <div id="content3" class="tab-content">
-                    <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro mb-2">Logística Externa y Despacho</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Procesamiento inmediato de pedidos digitales. Coordinación de recolecciones y entregas programadas hacia comercios de conveniencia o distribución local para mantener el stock siempre disponible.</p>
+            </div>
+
+            <!-- Tecnología 3: Soporte Postventa -->
+            <div class="bg-nuvilaCrema/40 rounded-3xl border border-nuvilaHueso overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md shadow-sm">
+                <div class="h-40 overflow-hidden bg-gray-100">
+                    <img src="assets/css/img/postventa.jpeg" alt="Soporte y Atención al Cliente Nuvila" class="w-full h-full object-cover">
                 </div>
-                <div id="content4" class="tab-content">
-                    <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro mb-2">Estrategia Omnicanal e Incentivos</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Campañas digitales dinámicas en redes sociales, cupones de descuento en el primer pedido, promociones por volumen y entregas gratuitas a nivel regional para acelerar el posicionamiento.</p>
+                <div class="p-6 space-y-3">
+                    <h3 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold">Soporte Postventa Continuo</h3>
+                    <p class="text-sm text-gray-800 leading-relaxed font-normal">Sistemas informáticos y WhatsApp Business integrados para resolver dudas de rendimiento, garantías exprés y educar al consumidor sobre fórmulas biodegradables.</p>
+                    <span class="inline-block bg-white text-nuvilaVerde text-xs px-3 py-1 rounded-full font-bold border border-nuvilaHueso">Atención automatizada 24/7</span>
                 </div>
-                <div id="content5" class="tab-content">
-                    <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro mb-2">Soporte Postventa y Garantía</h3>
-                    <p class="text-gray-600 text-sm leading-relaxed mb-4">Atención inmediata de incidencias o dudas a través de WhatsApp Business, encuestas directas de satisfacción para mejora del producto y políticas claras de reposición exprés.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+     5. OBJETIVOS E IMPACTO SOCIAL / AMBIENTAL
+     ========================================== -->
+<section class="py-20 bg-nuvilaCrema/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="text-center space-y-3">
+            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro font-bold">Objetivos</h2>
+            <p class="text-nuvilaVerde text-sm uppercase tracking-wider font-bold">Nuestra misión y visión de impacto ecológico regional</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Objetivo 1: Promover la Innovación -->
+            <div class="bg-white p-8 rounded-3xl border border-nuvilaHueso shadow-sm flex flex-col justify-between transition-all duration-300 hover:shadow-md">
+                <div class="space-y-4">
+                    <h4 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold flex items-center gap-2.5">
+                        <span class="w-3 h-3 bg-nuvilaVerde rounded-full"></span> Promover la Innovación
+                    </h4>
+                    <p class="text-sm text-gray-800 leading-relaxed">Impulsar la investigación continua y el desarrollo de nuevas fórmulas biodegradables de base vegetal adaptadas a las exigencias dermatológicas del consumidor actual.</p>
+                    <div class="pt-3 text-xs text-gray-700 space-y-1.5 border-t border-gray-100 font-medium">
+                        <p><i class="fa-solid fa-check text-nuvilaVerde mr-1.5 font-bold"></i> Optimización de insumos limpios.</p>
+                        <p><i class="fa-solid fa-check text-nuvilaVerde mr-1.5 font-bold"></i> Alianzas con proveedores certificados.</p>
+                    </div>
                 </div>
-                <div id="content6" class="tab-content">
-                    <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro mb-3">Actividades de Soporte Corporativo</h3>
-                    <div class="grid md:grid-cols-2 gap-6 text-xs text-gray-600">
-                        <div class="bg-nuvilaCrema/50 p-4 rounded-xl">
-                            <strong><i class="fa-solid fa-building mr-1 text-nuvilaVerde"></i> Infraestructura:</strong> Planificación estratégica de costos, sistemas contables rígidos y estricto cumplimiento legal de normas ambientales.
-                        </div>
-                        <div class="bg-nuvilaCrema/50 p-4 rounded-xl">
-                            <strong><i class="fa-solid fa-users-gear mr-1 text-nuvilaVerde"></i> Recursos Humanos:</strong> Reclutamiento enfocado en valores sustentables, capacitación constante en manufactura limpia y seguridad laboral.
-                        </div>
-                        <div class="bg-nuvilaCrema/50 p-4 rounded-xl">
-                            <strong><i class="fa-solid fa-laptop-code mr-1 text-nuvilaVerde"></i> Desarrollo Tecnológico:</strong> Investigación continua para optimizar fórmulas biodegradables y mantenimiento del sistema web/QR.
-                        </div>
-                        <div class="bg-nuvilaCrema/50 p-4 rounded-xl">
-                            <strong><i class="fa-solid fa-boxes-packing mr-1 text-nuvilaVerde"></i> Abastecimiento:</strong> Negociaciones de volumen con productores de aceites esenciales y compra eficiente de envases reciclables.
-                        </div>
+            </div>
+
+            <!-- Objetivo 2: Reducir Riesgos -->
+            <div class="bg-white p-8 rounded-3xl border border-nuvilaHueso shadow-sm flex flex-col justify-between transition-all duration-300 hover:shadow-md">
+                <div class="space-y-4">
+                    <h4 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold flex items-center gap-2.5">
+                        <span class="w-3 h-3 bg-nuvilaVerde rounded-full"></span> Reducir Riesgos e Impacto
+                    </h4>
+                    <p class="text-sm text-gray-800 leading-relaxed">Reducir drásticamente la contaminación de mantos acuíferos eliminando fosfatos y químicos pesados, mitigando las afecciones y alergias en pieles sensibles.</p>
+                    <div class="pt-3 text-xs text-gray-700 space-y-1.5 border-t border-gray-100 font-medium">
+                        <p><i class="fa-solid fa-check text-nuvilaVerde mr-1.5 font-bold"></i> Fórmulas dermatológicamente suaves.</p>
+                        <p><i class="fa-solid fa-check text-nuvilaVerde mr-1.5 font-bold"></i> Eliminación de mermas e impactos.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Objetivo 3: Impacto Social -->
+            <div class="bg-white p-8 rounded-3xl border border-nuvilaHueso shadow-sm flex flex-col justify-between transition-all duration-300 hover:shadow-md">
+                <div class="space-y-4">
+                    <h4 class="font-serif text-xl text-nuvilaVerdeOscuro font-bold flex items-center gap-2.5">
+                        <span class="w-3 h-3 bg-nuvilaVerde rounded-full"></span> Impacto Social y Local
+                    </h4>
+                    <p class="text-sm text-gray-800 leading-relaxed">Colaborar activamente con la comunidad universitaria, comercios ecológicos y bazares locales de Morelos para incentivar hábitos de consumo responsables.</p>
+                    <div class="pt-3 text-xs text-gray-700 space-y-1.5 border-t border-gray-100 font-medium">
+                        <p><i class="fa-solid fa-check text-nuvilaVerde mr-1.5 font-bold"></i> Trabajo con distribuidores locales.</p>
+                        <p><i class="fa-solid fa-check text-nuvilaVerde mr-1.5 font-bold"></i> Programas de concientización refill.</p>
                     </div>
                 </div>
             </div>
@@ -295,72 +237,108 @@
     </div>
 </section>
 
-<section id="porter" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <span class="text-nuvilaVerde font-semibold uppercase tracking-widest text-xs block">Análisis Competitivo</span>
-            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro mt-2">Modelo de las 5 Fuerzas de Porter</h2>
-            <p class="text-gray-500 text-sm mt-2">Evaluación estratégica de Nuvila dentro del sector de productos de limpieza ecológicos.</p>
+<!-- ==========================================
+     6. NUESTRO ENTORNO (BLOQUE INTEGRADO AL INDEX)
+     ========================================== -->
+<section id="entorno" class="py-20 bg-white border-t border-nuvilaHueso">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+        
+        <div class="text-center space-y-2">
+            <span class="text-nuvilaVerde font-bold uppercase tracking-widest text-base block animate-pulse">Análisis de Mercado Corporativo</span>
+            <h2 class="font-serif text-4xl text-nuvilaVerdeOscuro font-bold">Nuestro Entorno</h2>
+            <div class="w-16 h-1 bg-nuvilaVerde mx-auto mt-2"></div>
+            <p class="text-gray-800 text-base font-medium pt-3">Estudio integral del ecosistema interno, competitivo y macroambiental que rodea a Nuvila en el estado de Morelos.</p>
         </div>
 
-        <div class="grid md:grid-cols-5 gap-6">
-            <div class="bg-nuvilaCrema p-6 rounded-2xl border border-nuvilaHueso flex flex-col justify-between">
-                <div>
-                    <span class="text-xs font-bold text-nuvilaVerde uppercase tracking-wider block mb-2">Fuerza 1</span>
-                    <h4 class="font-serif text-base text-nuvilaVerdeOscuro font-bold mb-3">Poder de Clientes</h4>
-                </div>
-                <p class="text-gray-600 text-xs leading-relaxed">
-                    <strong>Alto:</strong> Los consumidores tienen gran variedad de marcas comunes en los supermercados tradicionales y alta sensibilidad a variaciones de precio.
+        <!-- SUBAPARTADO: NUESTRA EMPRESA -->
+        <div class="grid md:grid-cols-3 gap-8 items-center bg-nuvilaCrema/20 p-8 rounded-3xl border border-nuvilaHueso">
+            <div class="md:col-span-2 space-y-4">
+                <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-building text-nuvilaVerde"></i> Nuestra Empresa
+                </h3>
+                <p class="text-base text-gray-800 leading-relaxed">
+                    Nuvila es nuestro emprendimiento dedicado a la elaboración y comercialización de suavizante ecológico para ropa. Como empresa emergente, contamos con la gran ventaja de adaptarnos rápidamente a las tendencias cambiantes del mercado y a las necesidades específicas de nuestros clientes. Sin embargo, al ser una marca nueva, también enfrentamos desafíos corporativos críticos como el posicionamiento de marca, la obtención de recursos financieros iniciales y la fuerte competencia contra monopolios consolidados.
                 </p>
             </div>
-            <div class="bg-nuvilaCrema p-6 rounded-2xl border border-nuvilaHueso flex flex-col justify-between">
-                <div>
-                    <span class="text-xs font-bold text-nuvilaVerde uppercase tracking-wider block mb-2">Fuerza 2</span>
-                    <h4 class="font-serif text-base text-nuvilaVerdeOscuro font-bold mb-3">Poder de Proveedores</h4>
-                </div>
-                <p class="text-gray-600 text-xs leading-relaxed">
-                    <strong>Medio:</strong> Dependemos de proveedores certificados de aceites esenciales e insumos biodegradables, lo cual limita los márgenes de negociación iniciales.
-                </p>
-            </div>
-            <div class="bg-nuvilaCrema p-6 rounded-2xl border border-nuvilaHueso flex flex-col justify-between">
-                <div>
-                    <span class="text-xs font-bold text-nuvilaVerde uppercase tracking-wider block mb-2">Fuerza 3</span>
-                    <h4 class="font-serif text-base text-nuvilaVerdeOscuro font-bold mb-3">Nuevos Entrantes</h4>
-                </div>
-                <p class="text-gray-600 text-xs leading-relaxed">
-                    <strong>Bajo-Medio:</strong> Requiere capital inicial para la formulación química limpia y certificaciones ecológicas, pero las barreras de fabricación artesanal son bajas.
-                </p>
-            </div>
-            <div class="bg-nuvilaCrema p-6 rounded-2xl border border-nuvilaHueso flex flex-col justify-between">
-                <div>
-                    <span class="text-xs font-bold text-nuvilaVerde uppercase tracking-wider block mb-2">Fuerza 4</span>
-                    <h4 class="font-serif text-base text-nuvilaVerdeOscuro font-bold mb-3">Sustitutos</h4>
-                </div>
-                <p class="text-gray-600 text-xs leading-relaxed">
-                    <strong>Alto:</strong> Existen alternativas caseras tradicionales (como el uso directo de vinagre blanco con bicarbonato) o suavizantes comerciales de bajo costo.
-                </p>
-            </div>
-            <div class="bg-nuvilaCrema p-6 rounded-2xl border border-nuvilaHueso flex flex-col justify-between">
-                <div>
-                    <span class="text-xs font-bold text-nuvilaVerde uppercase tracking-wider block mb-2">Fuerza 5</span>
-                    <h4 class="font-serif text-base text-nuvilaVerdeOscuro font-bold mb-3">Rivalidad</h4>
-                </div>
-                <p class="text-gray-600 text-xs leading-relaxed">
-                    <strong>Muy Alta:</strong> El mercado de suavizantes está completamente dominado por transnacionales con presupuestos masivos de marketing y distribución masiva.
-                </p>
+            <div class="rounded-2xl overflow-hidden shadow-md border border-nuvilaHueso">
+                <img src="assets/css/img/entorno.jpeg" alt="Análisis de Entorno" class="w-full h-48 object-cover">
             </div>
         </div>
-    </div>
-</section>
 
-<section class="py-20 bg-nuvilaVerde text-nuvilaCrema">
-    <div class="max-w-4xl mx-auto px-4 text-center space-y-6">
-        <span class="text-xs font-bold uppercase tracking-widest bg-white/20 px-3 py-1 rounded-full inline-block">Cierre de Proyecto</span>
-        <h2 class="font-serif text-4xl">Conclusión Estratégica</h2>
-        <div class="w-16 h-0.5 bg-white/40 mx-auto"></div>
-        <p class="text-sm md:text-base leading-relaxed text-nuvilaCrema/90 max-w-2xl mx-auto">
-            El desarrollo de <strong>Nuvila</strong> demuestra que es viable estructurar un modelo de negocio balanceado que responda a las necesidades ecológicas y dermatológicas de la sociedad actual. A través de una robusta cadena de valor basada en la eficiencia operativa de manufactura en frío e inventario digital, y mitigando las fuerzas de la competencia mediante un branding de diferenciación claro, nos proyectamos como una alternativa escalable y rentable hacia el futuro de los productos del hogar sustentables.
-        </p>
+        <!-- SUBAPARTADO: MICROENTORNO -->
+        <div class="space-y-4">
+            <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro font-bold flex items-center gap-2">
+                <i class="fa-solid fa-users-gear text-nuvilaVerde"></i> Microentorno de Nuvila
+            </h3>
+            <div class="grid md:grid-cols-4 gap-6 text-sm text-gray-800">
+                <div class="p-5 bg-white rounded-2xl border border-nuvilaHueso shadow-sm space-y-2">
+                    <p class="font-bold text-nuvilaVerdeOscuro text-base"><i class="fa-solid fa-truck-ramp-box text-nuvilaVerde mr-1"></i> Proveedores</p>
+                    <p class="leading-relaxed text-gray-700">BioAlei (esencias y glicerina), Elemental Botica (esencias naturales), El Capiri (agua purificada) y empaques personalizados de Grupo Bioempaques de México.</p>
+                </div>
+                <div class="p-5 bg-white rounded-2xl border border-nuvilaHueso shadow-sm space-y-2">
+                    <p class="font-bold text-nuvilaVerdeOscuro text-base"><i class="fa-solid fa-share-nodes text-nuvilaVerde mr-1"></i> Intermediarios</p>
+                    <p class="leading-relaxed text-gray-700">Uso de plataformas y redes sociales (Facebook, Instagram, TikTok) como tienda virtual primaria, y distribución proyectada en bazares o tiendas ecológicas de Morelos.</p>
+                </div>
+                <div class="p-5 bg-white rounded-2xl border border-nuvilaHueso shadow-sm space-y-2">
+                    <p class="font-bold text-nuvilaVerdeOscuro text-base"><i class="fa-solid fa-hand-fist text-nuvilaVerde mr-1"></i> Competidores</p>
+                    <p class="leading-relaxed text-gray-700">Marcas transnacionales líderes (Suavitel y Downy) equipadas con presupuestos masivos de marketing e infraestructura pesada en supermercados tradicionales.</p>
+                </div>
+                <div class="p-5 bg-white rounded-2xl border border-nuvilaHueso shadow-sm space-y-2">
+                    <p class="font-bold text-nuvilaVerdeOscuro text-base"><i class="fa-solid fa-users text-nuvilaVerde mr-1"></i> Público y Clientes</p>
+                    <p class="leading-relaxed text-gray-700">Jóvenes, estudiantes y familias interesadas en adoptar hábitos de consumo responsables que valoran la sustentabilidad y la transparencia en las marcas.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SUBAPARTADO: MACROENTORNO -->
+        <div class="space-y-4">
+            <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro font-bold flex items-center gap-2">
+                <i class="fa-solid fa-earth-americas text-nuvilaVerde"></i> Macroentorno de Nuvila
+            </h3>
+            <div class="grid md:grid-cols-5 gap-4 text-sm text-gray-800">
+                <div class="p-4 bg-nuvilaCrema/20 rounded-xl space-y-1">
+                    <p class="font-bold text-nuvilaVerde text-base uppercase">Demográfico</p>
+                    <p class="leading-relaxed text-gray-700">Morelos cuenta con cerca de dos millones de habitantes, con nuevas generaciones preocupadas por el entorno natural.</p>
+                </div>
+                <div class="p-4 bg-nuvilaCrema/20 rounded-xl space-y-1">
+                    <p class="font-bold text-nuvilaVerde text-base uppercase">Económico</p>
+                    <p class="leading-relaxed text-gray-700">Administración cuidadosa de recursos ante la inflación en transporte, envases y alza de materias primas.</p>
+                </div>
+                <div class="p-4 bg-nuvilaCrema/20 rounded-xl space-y-1">
+                    <p class="font-bold text-nuvilaVerde text-base uppercase">Cultural</p>
+                    <p class="leading-relaxed text-gray-700">Creciente conciencia social en México sobre la reducción de químicos agresivos y adopción de hábitos sustentables.</p>
+                </div>
+                <div class="p-4 bg-nuvilaCrema/20 rounded-xl space-y-1">
+                    <p class="font-bold text-nuvilaVerde text-base uppercase">Político / Legal</p>
+                    <p class="leading-relaxed text-gray-700">Cumplimiento rígido de normativas de etiquetado y leyes de comercialización de limpieza locales.</p>
+                </div>
+                <div class="p-4 bg-nuvilaCrema/20 rounded-xl space-y-1">
+                    <p class="font-bold text-nuvilaVerde text-base uppercase">Tecnología</p>
+                    <p class="leading-relaxed text-gray-700">Herramientas digitales básicas para el control de inventarios QR, redes dinámicas y gestión eficiente de pedidos.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SUBAPARTADO: NUESTRO AMBIENTE -->
+        <div class="grid md:grid-cols-2 gap-8 items-center bg-nuvilaCrema/20 p-8 rounded-3xl border border-nuvilaHueso">
+            <div class="space-y-4">
+                <h3 class="font-serif text-2xl text-nuvilaVerdeOscuro font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-seedling text-nuvilaVerde"></i> Nuestro Ambiente
+                </h3>
+                <p class="text-base text-gray-800 leading-relaxed">
+                    La disponibilidad constante de agua purificada y materias primas naturales de base vegetal es indispensable para nuestra producción. Respondemos directamente a la preocupación social por la contaminación del agua y los desechos plásticos, implementando una fórmula biodegradable y un sistema de empaque premium reciclable tipo Refill para frenar de raíz el impacto ecológico.
+                </p>
+            </div>
+            
+            <!-- Implementación del mapa real de Google proporcionado por el usuario -->
+            <div class="space-y-2">
+                <p class="font-bold text-nuvilaVerdeOscuro text-base flex items-center gap-1.5"><i class="fa-solid fa-map-location-dot text-nuvilaVerde"></i> Ubicación del Centro Operativo</p>
+                <div class="w-full h-56 rounded-2xl overflow-hidden shadow-md border border-nuvilaHueso">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1224.911070070406!2d-99.17373284697533!3d18.920344942253934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce7573e8dae1a5%3A0x1ecb7636116a3ca1!2sAlestra!5e1!3m2!1ses-419!2smx!4v1782397200166!5m2!1ses-419!2smx" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </div>
+
     </div>
 </section>
 
